@@ -1,0 +1,212 @@
+--->JS is a programming language,used to give instructions to the computer.
+--->ctrl + r ==> used to clear the console
+--->vs code is the editor given by microsoft.
+
+
+--->console.log is used to print a message to the console.
+--->' ; ' is represent the statement is finished in that line.
+
+    console.log("Bhanu Neventh");
+    console.log("Bhanu Neventh")
+    console.log('Bhanu Neventh');
+
+    --->the above three statements are same.
+
+
+VARIABLES 
+==========
+
+    --->Varaibles are containers for data.
+    --->In memroy, there is some area that area will called as memory location and in that location if we store any value and that location we can give a name that name will called as variable. 
+
+        age = 25
+
+        name = "Bhanu"
+
+    Rules:
+    ------
+
+    --->Varaible names are case sensitive, "a" & "A" are different.
+    --->Only letters,digits, _ and $ are allowed.even space is also not allowed.
+    --->Only a letter,underscore,dollar are allowed as first character.But digits are not allowed as first character in variables.
+    --->Reserved words cannot be used as variable names.
+
+Camelcase:
+fullName
+
+Snakecase:
+full_name
+
+pascalcase:
+FullName
+
+kababcase:
+full-name
+
+--->only camelcase is allowed.
+
+
+LET,VAR AND CONST:
+==================
+
+var ---> variables can be declared & updated.A global scope variable.
+let ---> variables can't be declared but can be updated.A block scope variable.
+const ---> variables can't be declared or updated.A block scope variable.
+
+
+--->ES means echma script.
+
+DATA TYPES:
+===========
+
+Number,String,Boolean,Undefined,Null,BigInt,Symbol
+
+Primitive DATA TYPES are 7
+
+Non - Primitive DATA TYPES are objects,arrays,functions.
+
+
+Objects are ntng but a collection of values. These are key value pairs.
+
+COMMENTS:
+=========
+
+--->It is a part of code which is not executed.
+
+---> // single line comments
+
+---> /* Multi line comments */
+
+
+
+OPERATORS:
+==========
+
+---> Used to perform some operation on data.
+
+    a + b => expression . a & b are operands. + is operator.
+
+    1.Arithmetic Operator:
+    ----------------------
+
+    Modulus --> %   5 % 2 = 1
+    Exponentiation ---> **  2**2 = 4
+
+    2.Unary Operator:
+    ------------------
+    ---> can perform operator with single operand.
+
+    3. Assaignment Operator:
+    -------------------------
+
+    ---> To assaign a values to variables.
+
+        =, +=, -= ,*=, %=, **=
+
+    4. Comparison Operator:
+    -----------------------
+
+    =={checks value only}, ===(equal to & type){checks only the data type.}
+    !=, !==
+    >, >=
+    <, <=
+
+    5. Logical Operator:
+    ---------------------
+
+    ----> Compare multiple expressions and gives final answer.
+
+
+    Logical AND ---->   &&
+    Logical OR  ----->  ||
+    Logical NOT ----->  !
+
+
+    &&
+    ===
+    T T ===> T
+    T F ===> F
+    F T ===> F
+    F F ===> F
+
+
+
+    ||
+    ===
+    T T ===> T
+    T F ===> T
+    F T ===> T
+    F F ===> F
+
+    !
+    =
+
+    T ---> F
+    F ---> T
+
+    6. Ternary Operators :
+    -----------------------
+     a ? b : c
+
+CONDITIONAL STATEMENTS:
+=======================
+
+    ---> To implement some conditions in the code.
+
+    if Statement:
+    -------------
+
+    if - else Statement:
+    --------------------   
+
+    else-if Statement:
+    -------------------
+
+    Switch Statement:
+    -----------------
+
+LOOPING STATEMENTS:
+===================
+
+    ---> To execute a piece of code again and again.
+
+    for loop:
+    ---------
+
+    while loop:
+    -----------
+
+    do while Loop:
+    --------------
+
+    for-of Loop:
+    ------------
+
+    for-in Loop:
+    ------------
+
+STRINGS:
+========
+
+    ---> String IS A sequence of characters used to represent text.
+
+    Template Literals : a way to have embedded expressions in strings.
+
+    String interpolation : to create string by doing substitution of placeholders.
+    escape charecters : \n \t{tab space}.
+
+
+    ----> \n looks like the length is 2 but it is ONE only.
+
+    STRING METHODS:
+    --------------
+
+        ---> THESE ARE BUILT IN FUNCTIONS TO manupulate a string.
+    ---> STRINGS ARE IMMUTABLE(no change).
+
+ARRAYS:
+=======
+
+    ---> Collection of items.
+    
+
