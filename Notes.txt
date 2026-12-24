@@ -202,11 +202,17 @@ STRINGS:
     --------------
 
         ---> THESE ARE BUILT IN FUNCTIONS TO manupulate a string.
-    ---> STRINGS ARE IMMUTABLE(no change).
+        ---> STRINGS ARE IMMUTABLE(no change).
 
 ARRAYS:
 =======
 
     ---> Collection of items.
-    
+
+    ARRAY METHODS:
+    ---------------
+        ---> Two types of methods are there. 
+            1.Array Changeble Methods
+            2.Array can Changeble Methods
+
 
