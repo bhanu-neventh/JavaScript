@@ -215,4 +215,42 @@ ARRAYS:
             1.Array Changeble Methods
             2.Array can Changeble Methods
 
+FUNCTIONS:
+==========
+
+    --->A block of code that performs a specific task,can be invoked whenever needed.
+    --->i/p will be passed inside parenthesis.
+
+
+    //function definition
+    fuction functName(para1,para2,...){
+        //do some work.
+    }
+
+    //function call
+    functName();
+
+
+    --->redundancy = repeating same thing, is not good prgming practise.
+    --->function parameters are local variables of a function and there scope is only that block only.
+
+    Arrow Functions:
+    ----------------
+        ---> compact way of writing a function.
+
+    Important Array Methods:
+    ------------------------
+    Map : create a new array with the results of some operation.The value its callback returns are used to form new array.
+
+    Filter : create a new array of elements that give true for a conition/filter. 
+    ex: all even elements.
+
+    reduce : performs some operations & reduces the array to a single value. It returns that single value.
+
+
+    
+
+
+
+
 
